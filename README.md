@@ -89,3 +89,15 @@ The main objective of HealthNote AI is to reduce the effort required to review l
 ## Disclaimer
 
 HealthNote AI is an educational prototype. It is intended to assist with understanding clinical documentation and should not replace professional medical judgment, diagnosis, or treatment decisions.
+
+## Screenshots
+
+### Dashboard
+![HealthNote AI Dashboard](screenshots/Dashboard.png)
+
+### AI Response
+![HealthNote AI Response](screenshots/Response.png)
+
+## Project Demo
+
+[Watch HealthNote AI Demo](demo/HealthNote-AI-Demo.mp4)
