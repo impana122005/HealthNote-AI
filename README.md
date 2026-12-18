@@ -100,4 +100,6 @@ HealthNote AI is an educational prototype. It is intended to assist with underst
 
 ## Project Demo
 
-[Watch HealthNote AI Demo](demo/HealthNote-AI-Demo.mp4)
+Watch the complete demonstration of HealthNote AI:
+
+[▶ Watch HealthNote AI – Screen Recording](https://drive.google.com/file/d/16T4K8xx3z8BIv4OvMgGUCFSnwZkJTCMg/view?usp=drivesdk)
